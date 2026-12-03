@@ -26,8 +26,8 @@
         <kotlin.compiler.jvmTarget>21</kotlin.compiler.jvmTarget>
         <kotlin.code.style>obsolete</kotlin.code.style> <!-- Kotlin obsolete IntelliJ IDEA codestyle -->
 
-        <postchain.version>3.49.25</postchain.version>
-        <postchain-chromia.version>3.40.6</postchain-chromia.version>
+        <postchain.version>3.49.26</postchain.version>
+        <postchain-chromia.version>3.40.9</postchain-chromia.version>
 
         <!-- Tests -->
         <directory.chain.version>1.110.11</directory.chain.version>
@@ -227,7 +227,7 @@
                 <configuration>
                     <allowInsecureRegistries>false</allowInsecureRegistries>
                     <from>
-                        <image>registry.gitlab.com/chromaway/core-tools/chromia-images/java21-postgres16-ubuntu:1.1.10@sha256:2f3cdcee9a7f12db4fd8b59e8ab39dde21c84fe183eb0560113c8454b69fd81c</image>
+                        <image>registry.gitlab.com/chromaway/core-tools/chromia-images/java21-postgres16-ubuntu:1.1.13@sha256:9120a3214ab965dcbaa8619cf45855ded33a6e4390cfc08a331f807ddd8cde1d</image>
                     </from>
                     <to>
                         <image>${image.name}</image>
