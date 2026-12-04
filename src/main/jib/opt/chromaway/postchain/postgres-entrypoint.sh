@@ -53,8 +53,12 @@ configure_allow_all_hosts() {
   # check password first so we can output the warning before postgres
   # messes it up
   file_env 'POSTGRES_PASSWORD'
+  # A new database gets the master's database password instead of the image default
+  if [ -n "${POSTCHAIN_DB_PASSWORD:-}" ]; then
+    POSTGRES_PASSWORD="$POSTCHAIN_DB_PASSWORD"
+  fi
   if [ "$POSTGRES_PASSWORD" ]; then
-    pass="PASSWORD '$POSTGRES_PASSWORD'"
+    pass="PASSWORD '${POSTGRES_PASSWORD//\'/\'\'}'"
     authMethod=md5
   else
     # The - option suppresses leading tabs but *not* spaces. :)
